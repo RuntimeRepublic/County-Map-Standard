@@ -11,6 +11,7 @@ KINDS = {"city", "unsd", "township", "fire", "library", "recreation", "cemetery"
          "hospital", "improvement", "industrial", "other"}
 TOP = ["format", "state", "county", "fips", "checked", "levy_year", "verdict", "budget_source", "gis",
        "countywide", "districts", "missing", "by"]
+OPTIONAL = ["review"]
 LEVY = {"name", "kind", "id", "mills", "source", "unverified", "note"}
 # USPS code -> state FIPS (50 states, DC, PR).
 STATE_FIPS = {"AL": "01", "AK": "02", "AZ": "04", "AR": "05", "CA": "06", "CO": "08", "CT": "09", "DE": "10", "DC": "11",
@@ -36,7 +37,7 @@ def check(d):
         if k not in d:
             err.append(f"missing field: {k}")
     for k in d:
-        if k not in TOP:
+        if k not in TOP and k not in OPTIONAL:
             err.append(f"unknown field: {k}")
     if d.get("format") != "county-map-report/1":
         err.append('format must be "county-map-report/1"')
@@ -83,11 +84,17 @@ def check(d):
                 err.append(f"{where}: source must be an https link")
             if not isinstance(r.get("unverified"), bool):
                 err.append(f"{where}: unverified must be true or false")
+    rv = d.get("review")
+    if rv is not None:
+        if not isinstance(rv, dict) or rv.get("level") not in (1, 2, 3, 4):
+            err.append("review.level must be 1, 2, 3 or 4")
+        elif rv.get("level", 1) >= 2 and not (rv.get("verified_by") and rv.get("verified_on")):
+            err.append("a level 2 or higher review needs verified_by and verified_on")
     if d.get("verdict") == "can-be-mapped" and not d.get("districts") and not d.get("countywide"):
         err.append("a can-be-mapped report needs at least one levy")
     if d.get("verdict") == "cant-be-mapped-yet" and not str(d.get("missing", "")).strip():
         err.append("a cant-be-mapped-yet report must say what is missing")
-    text = json.dumps({k: v for k, v in d.items() if k not in ("budget_source", "gis")})
+    text = json.dumps({k: v for k, v in d.items() if k not in ("budget_source", "gis", "review")})
     text = re.sub(r'"source": "[^"]*"', "", text)
     for pat, what in PERSONAL:
         if pat.search(text):
