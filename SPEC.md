@@ -45,7 +45,8 @@ One JSON file per county per levy year, named `<STATE>-<FIPS>-<county>.json` (lo
 | `countywide` | Levies that apply everywhere in the county (state, county) |
 | `districts` | Every other levying government, each with a `kind` |
 | `missing` | What is missing (required when the verdict is `cant-be-mapped-yet`) |
-| `by` | Call sign of the researcher |
+| `by` | Call sign of the researcher (add the AI used, for example `Longbow (AI: Grok)`) |
+| `review` | Optional: `level` (1 to 4), `issue` (review thread link), `verified_by`, `verified_on`, `notes`. Level 2 or higher needs `verified_by` and `verified_on`. |
 
 Each levy has `name`, `mills` (a number exactly as the source shows, or `null` if it levies nothing that year), `source` (https), `unverified` (true or false), and optionally `kind`, `id` (the county's own district number) and `note`.
 

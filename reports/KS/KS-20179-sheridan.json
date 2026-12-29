@@ -1,0 +1,285 @@
+{
+ "format": "county-map-report/1",
+ "state": "KS",
+ "county": "Sheridan",
+ "fips": "20179",
+ "checked": "2026-12-29",
+ "levy_year": "2025",
+ "verdict": "cant-be-mapped-yet",
+ "budget_source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+ "gis": "https://services1.arcgis.com/q2CglofYX6ACNEeu/arcgis/rest/services/2026_Tax_Units/FeatureServer",
+ "countywide": [
+  {
+   "name": "State of Kansas",
+   "mills": 1.5,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Sheridan County",
+   "mills": 70.289,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  }
+ ],
+ "districts": [
+  {
+   "name": "City of Hoxie",
+   "kind": "city",
+   "mills": 55.033,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "City of Selden",
+   "kind": "city",
+   "mills": 54.06,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "USD 211",
+   "kind": "unsd",
+   "mills": 56.221,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "USD 274",
+   "kind": "unsd",
+   "mills": 55.446,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "USD 291",
+   "kind": "unsd",
+   "mills": 38.488,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "USD 292",
+   "kind": "unsd",
+   "mills": 50.066,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "USD 293",
+   "kind": "unsd",
+   "mills": 77.736,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "USD 294",
+   "kind": "unsd",
+   "mills": 49.684,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "USD 316",
+   "kind": "unsd",
+   "mills": 55.793,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "USD 412",
+   "kind": "unsd",
+   "mills": 47.951,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Oakley Fire",
+   "kind": "fire",
+   "mills": 1.682,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Rural Fire 1",
+   "kind": "fire",
+   "mills": 4.242,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Rural Fire 4",
+   "kind": "fire",
+   "mills": 1.561,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Regional Library",
+   "kind": "library",
+   "mills": 1.39,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Dresden Cemetery",
+   "kind": "cemetery",
+   "mills": 1.573,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Fairview Cemetery",
+   "kind": "cemetery",
+   "mills": 3.23,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Hawkeye Cemetery",
+   "kind": "cemetery",
+   "mills": 1.816,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Lucerne Cemetery",
+   "kind": "cemetery",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Rexford Cemetery",
+   "kind": "cemetery",
+   "mills": 0.562,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Selden Cemetery",
+   "kind": "cemetery",
+   "mills": 0.875,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Adell Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Bloomfield Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Bowcreek Township",
+   "kind": "township",
+   "mills": 0.482,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Kenneth Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Logan Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Parnell Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Prairie Dog Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "East Saline Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "West Saline Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Sheridan Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Solomon Township",
+   "kind": "township",
+   "mills": 2.697,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Springbrook Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Union Township",
+   "kind": "township",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Valley Township",
+   "kind": "township",
+   "mills": 0.319,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  },
+  {
+   "name": "Tax Increment",
+   "kind": "other",
+   "mills": 0.0,
+   "source": "https://admin.ks.gov/media/cms/Sheridan_County_55dc6e73903c1.pdf",
+   "unverified": false
+  }
+ ],
+ "missing": "The 2026 levy sheet (taxes due November 2026) is still needed; these are the 2025 levies. Tax unit 003 is in the 2026_Tax_Units boundary service but not on the 2025 levy sheet (units 001 and 002 on page 1, township units 010-096 on page 2). The boundary service names no publisher, so it is not yet an official source. The county's own website showed no posted budget, levy sheet or GIS service.",
+ "by": "Longbow (AI: Grok)",
+ "review": {
+  "level": 1,
+  "issue": "https://github.com/RuntimeRepublic/Kansas-Property-Tax/issues/10",
+  "verified_by": null,
+  "verified_on": null,
+  "notes": [
+   "2026-12-29 (Longbow, Claude): every mill figure matches the source PDF, which is the 2025 levy sheet, so levy_year is 2025, not 2026.",
+   "The page 2 column headed '2024 Levies by Taxing Units' looks like a typo on the county's sheet (the left column says 2025).",
+   "Page 2 also lists total mills per tax unit; with an official boundary service that would make Sheridan mappable."
+  ]
+ }
+}
