@@ -1,0 +1,560 @@
+{
+ "format": "county-map-report/1",
+ "state": "CA",
+ "county": "Riverside",
+ "fips": "06065",
+ "checked": "2026-12-30",
+ "levy_year": "2026",
+ "verdict": "can-be-mapped",
+ "budget_source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+ "gis": "https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/Assessor/MapServer/50",
+ "countywide": [
+  {
+   "name": "GENERAL PURPOSE",
+   "id": "01-0000",
+   "mills": 10,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Prop 13 general levy (1%). Source shows 1.00000000% of assessed value for 2026-27; mills = percent x 10. Article XIII A 1% limit; one levy shared among the county, cities, schools and special districts by state allocation formula (not separate rates)."
+  }
+ ],
+ "districts": [
+  {
+   "name": "SBE UNITARY",
+   "kind": "other",
+   "id": "01-0001",
+   "mills": 21.6764,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 2.16764000% of assessed value for 2026-27; mills = percent x 10. Applies only to state-assessed (SBE) utility and railroad property, not ordinary parcels."
+  },
+  {
+   "name": "SBE UNITARY RAILROAD",
+   "kind": "other",
+   "id": "01-0002",
+   "mills": 11.6495,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 1.16495000% of assessed value for 2026-27; mills = percent x 10. Applies only to state-assessed (SBE) utility and railroad property, not ordinary parcels."
+  },
+  {
+   "name": "SBE QUALIFIED ELECTRIC PROP",
+   "kind": "other",
+   "id": "01-0095",
+   "mills": 21.6764,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 2.16764000% of assessed value for 2026-27; mills = percent x 10. Applies only to state-assessed (SBE) utility and railroad property, not ordinary parcels."
+  },
+  {
+   "name": "ALVORD UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-0501",
+   "mills": 1.95,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.19500000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "BANNING UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-0801",
+   "mills": 1.3509,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.13509000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "BEAUMONT UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-1101",
+   "mills": 0.7,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.07000000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "COACHELLA VALLEY UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-1601",
+   "mills": 0.9719,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.09719000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "CORONA NORCO UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-1701",
+   "mills": 0.678,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.06780000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "DESERT SANDS UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-2001",
+   "mills": 0.75,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.07500000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "LAKE ELSINORE UNIFIED",
+   "kind": "unsd",
+   "id": "03-2301",
+   "mills": 0.47,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.04700000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "HEMET UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-3201",
+   "mills": 1.2,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.12000000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "JURUPA UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-3601",
+   "mills": 0.8,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.08000000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "MENIFEE SCHOOL",
+   "kind": "unsd",
+   "id": "03-3901",
+   "mills": 0.75,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.07500000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "MORENO VALLEY UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-4201",
+   "mills": 0.9812,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.09812000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "MURRIETA UNIFIED B&I",
+   "kind": "unsd",
+   "id": "03-4520",
+   "mills": 0.8645,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.08645000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "NUVIEW SCHOOL",
+   "kind": "unsd",
+   "id": "03-4701",
+   "mills": 0.7358,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.07358000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "PALM SPRINGS UNIFIED B&I 1992-A",
+   "kind": "unsd",
+   "id": "03-5128",
+   "mills": 0.5644,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.05644000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "PALO VERDE UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-5301",
+   "mills": 0.4501,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.04501000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "PALO VERDE COMMUNITY COLLEGE",
+   "kind": "other",
+   "id": "03-5401",
+   "mills": 0.1761,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.01761000% of assessed value for 2026-27; mills = percent x 10. Community college district voter-approved debt."
+  },
+  {
+   "name": "PERRIS SCHOOL",
+   "kind": "unsd",
+   "id": "03-5701",
+   "mills": 0.7431,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.07431000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "RIVERSIDE UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-5801",
+   "mills": 0.65,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.06500000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "SAN JACINTO UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-6301",
+   "mills": 1.7,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.17000000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "TEMECULA UNIFIED B&I",
+   "kind": "unsd",
+   "id": "03-6520",
+   "mills": 0.1498,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.01498000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "VAL VERDE UNIFIED",
+   "kind": "unsd",
+   "id": "03-8001",
+   "mills": 0.9,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.09000000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "PERRIS UNION HS",
+   "kind": "unsd",
+   "id": "03-8601",
+   "mills": 0.4712,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.04712000% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt."
+  },
+  {
+   "name": "DESERT COMMUNITY COLLEGE",
+   "kind": "other",
+   "id": "03-9001",
+   "mills": 0.35,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.03500000% of assessed value for 2026-27; mills = percent x 10. Community college district voter-approved debt."
+  },
+  {
+   "name": "RIVERSIDE CITY COMMUNITY COLLEGE",
+   "kind": "other",
+   "id": "03-9101",
+   "mills": 0.2767,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.02767000% of assessed value for 2026-27; mills = percent x 10. Community college district voter-approved debt."
+  },
+  {
+   "name": "MT SAN JACINTO JR COLLEGE",
+   "kind": "other",
+   "id": "03-9201",
+   "mills": 0.031,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00310000% of assessed value for 2026-27; mills = percent x 10. Community college district voter-approved debt."
+  },
+  {
+   "name": "CITY OF RIVERSIDE",
+   "kind": "city",
+   "id": "02-2701",
+   "mills": 0,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00000000% of assessed value for 2026-27; mills = percent x 10. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "SAN BERNARDINO VLY COM COLLEGE",
+   "kind": "other",
+   "id": "03-0009",
+   "mills": 0.456643,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.04566430% of assessed value for 2026-27; mills = percent x 10. Community college district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "COLTON JOINT UNIFIED SCHOOL",
+   "kind": "unsd",
+   "id": "03-0018",
+   "mills": 1.2257972,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.12257972% of assessed value for 2026-27; mills = percent x 10. School district voter-approved bond debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "SAN GORGONIO PASS MEM HOSPITAL",
+   "kind": "hospital",
+   "id": "04-4391",
+   "mills": 0.4113,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.04113000% of assessed value for 2026-27; mills = percent x 10. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "CV WATER DISTRICT STATE WTR PROJ",
+   "kind": "other",
+   "id": "04-4821",
+   "mills": 1.1,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.11000000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "DESERT WATER AG",
+   "kind": "other",
+   "id": "04-5121",
+   "mills": 0.5,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.05000000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "SAN GORGONIO PASS WTR AGENCY DS",
+   "kind": "other",
+   "id": "04-5171",
+   "mills": 1.75,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.17500000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "MWD EAST 1301999",
+   "kind": "other",
+   "id": "04-5301",
+   "mills": 0.085,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00850000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "MWD WEST 1302999",
+   "kind": "other",
+   "id": "04-5351",
+   "mills": 0.085,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00850000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "MWD WEST 11TH FR 1302011",
+   "kind": "other",
+   "id": "04-5372",
+   "mills": 0.085,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00850000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-18",
+   "kind": "improvement",
+   "id": "04-5407",
+   "mills": 0,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00000000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST 15",
+   "kind": "improvement",
+   "id": "04-5466",
+   "mills": 0.304,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.03040000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST 18",
+   "kind": "improvement",
+   "id": "04-5469",
+   "mills": 0.156,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.01560000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST 22",
+   "kind": "improvement",
+   "id": "04-5474",
+   "mills": 0.0216,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00216000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DST U-22",
+   "kind": "improvement",
+   "id": "04-5476",
+   "mills": 0.03,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00300000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-12",
+   "kind": "improvement",
+   "id": "04-5487",
+   "mills": 0.0684,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00684000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-9",
+   "kind": "improvement",
+   "id": "04-5488",
+   "mills": 0.175,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.01750000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-10",
+   "kind": "improvement",
+   "id": "04-5489",
+   "mills": 0,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00000000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-2",
+   "kind": "improvement",
+   "id": "04-5492",
+   "mills": 0.0413,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00413000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-4",
+   "kind": "improvement",
+   "id": "04-5494",
+   "mills": 0.2438,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.02438000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-5",
+   "kind": "improvement",
+   "id": "04-5495",
+   "mills": 0.044,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00440000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-6",
+   "kind": "improvement",
+   "id": "04-5496",
+   "mills": 0.225,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.02250000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-8",
+   "kind": "improvement",
+   "id": "04-5498",
+   "mills": 0.012,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00120000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-14",
+   "kind": "improvement",
+   "id": "04-5502",
+   "mills": 0,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00000000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "SAN BERNARDINO V MUNI WTR DS",
+   "kind": "other",
+   "id": "04-5651",
+   "mills": 0.4,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.04000000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP DIST U-21",
+   "kind": "improvement",
+   "id": "04-5927",
+   "mills": 0.1275,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.01275000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP U-35",
+   "kind": "improvement",
+   "id": "04-5954",
+   "mills": 0.043,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00430000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "EMWD IMP U-36",
+   "kind": "improvement",
+   "id": "04-5955",
+   "mills": 0.043,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.00430000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "RCWD R DIV DS",
+   "kind": "other",
+   "id": "28-5275",
+   "mills": 3,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.30000000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  },
+  {
+   "name": "RCWD SAN R DIV DS",
+   "kind": "other",
+   "id": "28-5291",
+   "mills": 5,
+   "source": "https://media.rivcocob.org/proceeds/2026/p2026_08_25_files/03.14001.pdf",
+   "unverified": false,
+   "note": "Source shows 0.50000000% of assessed value for 2026-27; mills = percent x 10. Water agency or district voter-approved debt. Rate calculated by the district (sheet section 'District Calculated')."
+  }
+ ],
+ "missing": "Level 3 still needs the tax rate area (TRA) crosswalk: which of these voter-approved rates applies in each TRA. The county parcel layer carries each parcel's TAX_RATE_AREA, so TRA boundaries can be drawn from it, but the TRA-to-district table was not found on an official page yet (UNVERIFIED that the Auditor-Controller publishes one). The 1% general levy's split among the county, cities, schools and special districts is not on this sheet. Mello-Roos (CFD) special taxes and fixed-charge special assessments are not ad valorem rates and are not included.",
+ "by": "Longbow (AI: Claude)",
+ "review": {
+  "level": 1,
+  "issue": null,
+  "verified_by": null,
+  "verified_on": null,
+  "notes": [
+   "2026-12-30 (Longbow, Claude): every rate copied from Attachment B, 'District List for District Tax Rate Entry' (dated 8/10/2026), New Rate 2026-27 column, of Resolution No. 2026-153 adopted by the Board of Supervisors on August 25, 2026 (Item 3.14). Checked against the scanned page image.",
+   "Names are copied exactly as printed on the county's sheet (abbreviations included): B&I = bond and interest, DS = debt service, CV = Coachella Valley, MWD = Metropolitan Water District, EMWD = Eastern Municipal Water District, RCWD = Rancho California Water District.",
+   "California rates are a percent of assessed value; mills here are the source percent times 10, with no rounding.",
+   "levy_year 2026 means fiscal year 2026-27 (bills mailed fall 2026).",
+   "Four lines are 0 for 2026-27 (City of Riverside; EMWD Imp. Dist. U-18, U-10 and U-14); kept because the county lists them."
+  ]
+ }
+}
