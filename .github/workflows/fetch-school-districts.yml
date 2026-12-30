@@ -1,0 +1,45 @@
+name: Fetch school districts
+# Checks monthly; saves a new school year's national NCES district list when NCES publishes it, as a pull request.
+on:
+  schedule:
+    - cron: "17 14 1 * *"
+  workflow_dispatch:
+    inputs:
+      year:
+        description: "School year code, e.g. 2425 (blank = newest)"
+        required: false
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Self-test
+        run: python3 tools/fetch_school_districts.py --selftest
+      - name: Download newest year if we don't have it
+        id: fetch
+        run: |
+          if [ -n "${{ inputs.year }}" ]; then out=$(python3 tools/fetch_school_districts.py --year "${{ inputs.year }}"); else out=$(python3 tools/fetch_school_districts.py); fi
+          echo "file=$out" >> "$GITHUB_OUTPUT"
+          echo "${out:-Nothing new from NCES.}"
+      - name: Open a pull request
+        if: steps.fetch.outputs.file != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FILE: ${{ steps.fetch.outputs.file }}
+        run: |
+          yr=$(basename "$FILE" .csv)
+          br="school-districts-$yr"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$br"
+          git add "$FILE"
+          git commit -m "[County-Map-Standard] - Added - NCES school district offices $yr"
+          git push -f origin "$br"
+          rows=$(($(wc -l < "$FILE") - 1))
+          gh api repos/${{ github.repository }}/pulls -f head="$br" -f base=main -f title="School district offices $yr (NCES, $rows districts)" -f body="Downloaded by the Fetch school districts Action from NCES EDGE (public domain). $rows rows. Merge to keep it." || echo "Pull request already open."
